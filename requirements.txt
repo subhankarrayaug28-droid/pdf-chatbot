@@ -1,0 +1,6 @@
+faiss-cpu>=1.8,<2
+numpy>=1.26,<3
+openai>=1.50,<3
+pypdf>=5,<7
+python-dotenv>=1,<2
+streamlit>=1.40,<2
